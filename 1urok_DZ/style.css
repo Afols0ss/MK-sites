@@ -1,56 +1,101 @@
-html {
-    font-size: 16px;
+* {
+    box-sizing: border-box;
 }
 
 body {
-    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 30px 0;
+    font-family: Arial, sans-serif;
     background-color: #F8FAFC;
     color: #1E293B;
-    margin: 0;
-    padding: 30px 20px;
 }
 
-.article {
-    max-width: 800px;
+.container {
+    max-width: 1200px;
+    width: 100%;
     margin: 0 auto;
-    background-color: white;
-    padding: 40px;
-    border-radius: 12px;
-}
-
-h1, h2 {
-    font-family: 'Montserrat', sans-serif;
-    font-weight: 700;
+    padding: 0 20px;
 }
 
 h1 {
-    font-size: 2.5rem;
-    line-height: 1.2;
-    color: #1E293B;
+    font-size: 32px;
+    margin-bottom: 30px;
 }
 
 h2 {
-    font-size: 1.75rem;
-    margin-top: 2rem;
-    color: #1E293B;
+    margin-top: 35px;
+    margin-bottom: 20px;
 }
 
-p {
-    font-size: 1rem;
-    line-height: 1.65;
+.product-card {
+    width: 320px;
+    box-sizing: border-box;
+    padding: 24px;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    margin-bottom: 20px;
+    background-color: white;
 }
 
-blockquote {
-    border-left: 4px solid #7C3AED;
-    padding-left: 20px;
-    margin: 30px 0;
-    font-style: italic;
+.product-image {
+    height: 130px;
+    background-color: #F1F5F9;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
 }
 
-blockquote p::first-letter {
-    font-size: 3.5rem;
-    float: left;
-    margin-right: 12px;
+.product-card h3 {
+    margin-top: 18px;
+}
+
+.product-card p {
+    line-height: 1.5;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
     color: #7C3AED;
-    line-height: 1;
+}
+
+button {
+    background-color: #7C3AED;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+.container2 {
+    background-color: #EDE9FE;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.collapse-top {
+    background-color: #DBEAFE;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 40px;
+}
+
+.collapse-bottom {
+    background-color: #DCFCE7;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+
+@media (max-width: 400px) {
+    .product-card {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
 }
