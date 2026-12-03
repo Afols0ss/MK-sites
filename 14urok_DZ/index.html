@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Domaska</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <h2 class="logo">Stilni Magaz</h2>
+
+            <nav>
+                <a href="#home">Главная</a>
+                <a href="#product">Товар</a>
+                <a href="#modal">Окно</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" id="home">
+
+        <h1>Товар</h1>
+
+        <!-- Задание 1: Карточка со скидкой -->
+        <section id="product">
+            <h2>СКИИИИИДООООЧКАААААА</h2>
+
+            <div class="card">
+
+                <span class="badge">-0,0001%</span>
+
+                <div class="product-image">🎧</div>
+
+                <h3>Наушнички</h3>
+
+                <p>
+                Наушнички дааааааааааа
+                </p>
+
+                <div class="prices">
+                    <span class="old-price">9999 €</span>
+                    <span class="new-price">9998 €</span>
+                </div>
+
+                <button>Подробнее</button>
+
+            </div>
+        </section>
+
+        <section id="modal" class="modal-demo">
+            <h2>Оконо</h2>
+
+            <p>
+            Пип
+            </p>
+
+            <button onclick="openModal()">
+            Открыть
+            </button>
+        </section>
+
+    </main>
+
+    <div class="overlay" id="overlay">
+
+        <div class="modal-window">
+
+            <button class="close-button" onclick="closeModal()">
+                ×
+            </button>
+
+            <h2>Пуп</h2>
+
+            <p>
+            Пук пук
+            </p>
+
+            <button onclick="closeModal()">
+                Понятно
+            </button>
+
+        </div>
+
+    </div>
+
+    <script>
+        function openModal() {
+            document.getElementById("overlay").style.display = "block";
+        }
+
+        function closeModal() {
+            document.getElementById("overlay").style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
